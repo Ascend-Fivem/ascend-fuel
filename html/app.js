@@ -5,7 +5,7 @@ const $ = (selector) => document.querySelector(selector);
 const $post = async (url, data) => {
     if (!url.startsWith("/")) url = `/${url}`;
 
-    const result = await fetch(`https://qb-fuel${url}`, {
+    const result = await fetch(`https://ascend-fuel${url}`, {
         method: "POST",
         headers: {
             "Content-Type": "application/json",
