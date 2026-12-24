@@ -8,6 +8,7 @@ description "A siple Fuel System for FiveM"
 ui_page "html/index.html"
 
 shared_scripts {
+	'@ascend-base/bridge/qb/names.lua', -- keep first
 	'@ascend-base/shared/locale.lua',
     "Config.lua",
 	'locales/*.lua',
@@ -32,3 +33,4 @@ files {
 dependency 'ascend-target'
 
 provide 'LegacyFuel'
+provide 'qb-fuel'
